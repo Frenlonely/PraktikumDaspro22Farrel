@@ -45,7 +45,7 @@ public class Survey22F {
             System.out.println("Responden " + (i + 1) + ": " + totalPerResponden / survei[i].length); // rata-rata = total dibagi jumlah kolom
         } // akhir perulangan responden
 
-        // ===================== RATA-RATA SETIAP PERTANYAAN =====================
+        // RATA-RATA SETIAP PERTANYAAN 
         System.out.println("\n========================================"); // mencetak garis pemisah dan baris kosong
         System.out.println("Rata-rata nilai setiap pertanyaan:"); // judul bagian rata-rata per pertanyaan
 
@@ -59,7 +59,7 @@ public class Survey22F {
             System.out.println("Pertanyaan " + (j + 1) + ": " + totalPerPertanyaan / survei.length); // rata-rata = total dibagi jumlah responden
         } // akhir perulangan pertanyaan
 
-        // ===================== RATA-RATA KESELURUHAN =====================
+        // RATA-RATA KESELURUHAN 
         System.out.println("\n========================================"); // mencetak garis pemisah dan baris kosong
 
         int jumlahData = JUMLAH_RESPONDEN * JUMLAH_PERTANYAAN; // total seluruh data = 10 x 6 = 60 jawaban

@@ -12,6 +12,7 @@ public class RekapLaundry22 { // Deklarasi kelas utama
                 data[i][j] = sc.nextInt(); // Menyimpan input ke baris ke-i dan kolom ke-j
             }
         }
+        sc.close(); // Menutup Scanner setelah input selesai
     }
 
     // Fungsi untuk menampilkan seluruh data dalam bentuk tabel rapi

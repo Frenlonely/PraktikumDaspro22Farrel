@@ -2,7 +2,7 @@ import java.util.Scanner; // Mengimpor kelas Scanner untuk membaca input dari ke
 
 public class KurirLogistikBLJR { // Deklarasi kelas utama program
 
-    // Function 1: Menghitung rata-rata paket dari hari yang berhasil saja (mengabaikan nilai 0)
+    // fungsi 1: Menghitung rata-rata paket dari hari yang berhasil saja (mengabaikan nilai 0)
     public static double hitungRataRataTerkirim(double[] dataPaket, int hariGagal) {
         double totalPaket = 0; // Variabel penyimpan total seluruh paket terkirim
         int hariBerhasil = dataPaket.length - hariGagal; // Menghitung jumlah hari yang tidak bernilai 0
@@ -17,7 +17,7 @@ public class KurirLogistikBLJR { // Deklarasi kelas utama program
         return totalPaket / hariBerhasil; // Mengembalikan rata-rata khusus hari yang berhasil
     }
 
-    // Function 2: Menentukan predikat kinerja kurir berdasarkan nilai rata-rata
+    // fungsi 2: Menentukan predikat kinerja kurir berdasarkan nilai rata-rata
     public static String tentukanPredikat(double rataRata) {
         if (rataRata >= 30) { // Kondisi batas kelayakan minimal 30 paket per hari
             return "SANGAT BAIK"; // Mengembalikan status jika syarat terpenuhi
